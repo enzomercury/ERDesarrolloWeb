@@ -91,6 +91,40 @@
     }
   }
 
+  /* Celular: servicios y planes contraídos, se abren al tocar.
+     En pantallas grandes los botones están ocultos y todo se ve abierto. */
+  const L = PT
+    ? { more: 'Ver mais', less: 'Ver menos', plan: 'Ver o que inclui', planLess: 'Ocultar detalhes' }
+    : { more: 'Ver más', less: 'Ver menos', plan: 'Ver qué incluye', planLess: 'Ocultar detalles' };
+  let accId = 0;
+  const makeAcc = (card, content, labels, cls) => {
+    if (!content) return;
+    const body = document.createElement('div');
+    body.className = 'acc-body';
+    body.id = 'acc-' + (++accId);
+    const inner = document.createElement('div');
+    inner.className = 'acc-inner';
+    content.parentNode.insertBefore(body, content);
+    inner.appendChild(content);
+    body.appendChild(inner);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'acc-toggle ' + cls;
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', body.id);
+    btn.innerHTML = `<span>${labels[0]}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+    btn.addEventListener('click', () => {
+      const open = !card.classList.contains('acc-open');
+      card.classList.toggle('acc-open', open);
+      btn.setAttribute('aria-expanded', open);
+      btn.querySelector('span').textContent = open ? labels[1] : labels[0];
+    });
+    body.parentNode.insertBefore(btn, body);
+    card.classList.add('acc');
+  };
+  document.querySelectorAll('.services .card').forEach(c => makeAcc(c, c.querySelector('p'), [L.more, L.less], 'acc-service'));
+  document.querySelectorAll('.plan').forEach(c => makeAcc(c, c.querySelector('ul'), [L.plan, L.planLess], 'acc-plan'));
+
   /* Filtros del portfolio */
   const filters = document.querySelectorAll('.filter');
   filters.forEach(btn => btn.addEventListener('click', () => {
