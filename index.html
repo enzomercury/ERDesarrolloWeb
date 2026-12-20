@@ -10,13 +10,16 @@
   <meta name="author" content="Enzo Román Celada">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://erdevs.com/">
+  <link rel="alternate" hreflang="es" href="https://erdevs.com/">
+  <link rel="alternate" hreflang="pt" href="https://erdevs.com/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://erdevs.com/">
   <meta name="theme-color" content="#16171B">
   <meta name="geo.region" content="UY">
   <meta name="geo.placename" content="Artigas, Uruguay">
 
   <!-- Iconos -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 
   <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
   <meta property="og:type" content="website">
@@ -42,7 +45,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Precarga de la foto -->
-  <link rel="preload" as="image" href="img/enzo-roman-800.webp" type="image/webp">
+  <link rel="preload" as="image" href="/img/enzo-roman-800.webp" type="image/webp">
 
   <!-- ============ Datos estructurados (Google) ============ -->
   <script type="application/ld+json">
@@ -89,7 +92,8 @@
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tiendas online (e-commerce)" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Optimización SEO y velocidad" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mantenimiento web" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas y proyectos educativos" } }
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas y proyectos educativos" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Talleres de inteligencia artificial, programación y robótica educativa" } }
           ]
         }
       },
@@ -108,7 +112,7 @@
         "@id": "https://erdevs.com/#web",
         "url": "https://erdevs.com/",
         "name": "ER|devs",
-        "inLanguage": "es-UY",
+        "inLanguage": ["es-UY", "pt-BR"],
         "publisher": { "@id": "https://erdevs.com/#negocio" }
       },
       {
@@ -140,415 +144,7 @@
   }
   </script>
 
-  <style>
-    /* =========================================================
-       IDENTIDAD VISUAL ER|devs
-       Naranja (energía) · Grafito (solidez) · Hueso (calidez)
-       · Turquesa (acento técnico, dialoga con la foto)
-       ========================================================= */
-    :root{
-      --orange:#FF6B2C;
-      --orange-2:#FF8A3D;
-      --amber:#FFC15E;
-      --teal:#3FC1B0;
-      --g-950:#101114;
-      --g-900:#16171B;
-      --g-850:#1B1D22;
-      --g-800:#22242A;
-      --g-700:#2D3037;
-      --g-600:#3B3F48;
-      --bone:#F3EDE5;
-      --text:#ECE7E0;
-      --muted:#A6A098;
-      --line:rgba(243,237,229,.09);
-      --grad:linear-gradient(120deg,var(--orange) 0%,var(--orange-2) 45%,var(--amber) 100%);
-      --radius:20px;
-      --ease:cubic-bezier(.2,.8,.2,1);
-      --f-display:'Space Grotesk',system-ui,sans-serif;
-      --f-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-      --w:1200px;
-    }
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;scroll-padding-top:84px}
-    body{
-      font-family:var(--f-body);background:var(--g-900);color:var(--text);
-      line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;
-    }
-    main,footer{overflow-x:clip}
-    img{max-width:100%;display:block}
-    a{color:inherit;text-decoration:none}
-    ul{list-style:none}
-    button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-    :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
-    .container{width:min(92%,var(--w));margin-inline:auto}
-    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-    .skip{position:absolute;left:-999px;top:8px;background:var(--orange);color:#111;padding:.5rem 1rem;border-radius:8px;z-index:2000}
-    .skip:focus{left:8px}
-
-    /* ---------- Fondo animado ---------- */
-    .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-    .bg::before{ /* grilla técnica */
-      content:"";position:absolute;inset:-2px;
-      background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-      background-size:64px 64px;
-      mask-image:radial-gradient(ellipse 80% 60% at 50% 20%,#000 30%,transparent 75%);
-      opacity:.55;
-    }
-    .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 22s var(--ease) infinite alternate}
-    .blob.b1{width:520px;height:520px;background:var(--orange);top:-160px;right:-120px}
-    .blob.b2{width:420px;height:420px;background:var(--teal);bottom:-180px;left:-140px;opacity:.16;animation-duration:28s}
-    .blob.b3{width:300px;height:300px;background:var(--amber);top:45%;left:55%;opacity:.12;animation-duration:32s}
-    @keyframes drift{to{transform:translate3d(-80px,90px,0) scale(1.15)}}
-
-    /* ---------- Tipografía ---------- */
-    h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.02em;color:var(--bone)}
-    .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .eyebrow{
-      display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:600;
-      letter-spacing:.18em;text-transform:uppercase;color:var(--orange-2);margin-bottom:1rem
-    }
-    .eyebrow::before{content:"";width:28px;height:2px;background:var(--grad);border-radius:2px}
-    .section{padding:clamp(4.5rem,10vw,8rem) 0;position:relative}
-    .section-head{max-width:680px;margin-bottom:3.5rem}
-    .section-head.center{margin-inline:auto;text-align:center}
-    .section-head.center .eyebrow{justify-content:center}
-    .section-head h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-bottom:1rem}
-    .section-head p{color:var(--muted);font-size:1.08rem}
-
-    /* ---------- Botones ---------- */
-    .btn{
-      display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
-      padding:.95rem 1.6rem;border-radius:14px;font-weight:600;font-size:1rem;
-      transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s,border-color .3s,color .3s;
-      will-change:transform
-    }
-    .btn svg{width:20px;height:20px;flex-shrink:0}
-    .btn-primary{background:var(--grad);color:#1a1209;box-shadow:0 10px 30px -10px rgba(255,107,44,.7),inset 0 1px 0 rgba(255,255,255,.35)}
-    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px -12px rgba(255,107,44,.85),inset 0 1px 0 rgba(255,255,255,.35)}
-    .btn-ghost{border:1px solid rgba(243,237,229,.18);color:var(--bone);background:rgba(255,255,255,.03);backdrop-filter:blur(8px)}
-    .btn-ghost:hover{border-color:var(--orange);color:var(--orange-2);transform:translateY(-3px)}
-
-    /* ---------- Header ---------- */
-    .header{position:fixed;inset:0 0 auto;z-index:1000;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
-    .header.scrolled{background:rgba(22,23,27,.78);backdrop-filter:blur(14px) saturate(140%);border-color:var(--line)}
-    .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-    .logo{font-family:var(--f-display);font-weight:700;font-size:1.45rem;letter-spacing:-.04em;display:flex;align-items:center;gap:.55rem}
-    .logo-mark{
-      width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
-      background:var(--grad);color:#1a1209;font-size:.95rem;font-weight:700;
-      box-shadow:0 6px 18px -6px rgba(255,107,44,.8)
-    }
-    .logo .bar{color:var(--orange)}
-    .nav-links{display:flex;align-items:center;gap:2rem}
-    .nav-links a{font-size:.95rem;color:var(--muted);font-weight:500;position:relative;transition:color .3s}
-    .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-    .nav-links a:not(.btn):hover{color:var(--bone)}
-    .nav-links a:not(.btn):hover::after{transform:scaleX(1)}
-    .nav-links .btn{padding:.6rem 1.1rem;font-size:.9rem;color:#1a1209}
-    .menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);position:relative}
-    .menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:var(--bone);border-radius:2px;transition:transform .35s var(--ease),opacity .2s}
-    .menu-btn span:nth-child(1){top:15px}.menu-btn span:nth-child(2){top:21px}.menu-btn span:nth-child(3){top:27px}
-    .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
-    .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
-    .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-
-    /* ---------- Hero ---------- */
-    .hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
-    .badge{
-      display:inline-flex;align-items:center;gap:.55rem;padding:.4rem .9rem .4rem .5rem;border-radius:99px;
-      background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:.85rem;color:var(--muted);margin-bottom:1.6rem
-    }
-    .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(63,193,176,.2);animation:pulse 2s infinite}
-    @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(63,193,176,0)}}
-    .hero h1{font-size:clamp(2.6rem,6.4vw,4.9rem);margin-bottom:1.5rem}
-    .hero h1 .line{display:block}
-    .hero-lead{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--muted);max-width:540px;margin-bottom:2.3rem}
-    .hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.8rem}
-    .hero-stats{display:flex;gap:2.4rem;flex-wrap:wrap}
-    .hero-stats div{border-left:2px solid var(--g-600);padding-left:1rem}
-    .hero-stats strong{display:block;font-family:var(--f-display);font-size:1.5rem;color:var(--bone)}
-    .hero-stats span{font-size:.85rem;color:var(--muted)}
-
-    /* Escena 3D del hero */
-    .scene{perspective:1400px;display:grid;place-items:center;min-height:460px}
-    .stage{
-      position:relative;width:min(100%,470px);aspect-ratio:1/1.02;transform-style:preserve-3d;
-      transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,-14deg));
-      transition:transform .9s var(--ease);
-    }
-    .layer{position:absolute;border-radius:22px;transform-style:preserve-3d}
-    .browser{
-      inset:6% 2% 12% 6%;background:linear-gradient(160deg,var(--g-800),var(--g-950));
-      border:1px solid rgba(255,255,255,.08);transform:translateZ(0);
-      box-shadow:
-        calc(var(--sx,10px) * 1) calc(var(--sy,30px) * 1) 60px -10px rgba(0,0,0,.65),
-        0 0 0 1px rgba(255,255,255,.02) inset;
-      overflow:hidden;transition:box-shadow .9s var(--ease)
-    }
-    .browser-bar{display:flex;align-items:center;gap:6px;padding:14px 16px;border-bottom:1px solid var(--line)}
-    .browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--g-600)}
-    .browser-bar i:first-child{background:var(--orange)}
-    .browser-bar .url{margin-left:12px;flex:1;height:22px;border-radius:7px;background:rgba(255,255,255,.05);font-size:.7rem;color:var(--muted);display:flex;align-items:center;padding-left:10px}
-    .browser-body{padding:22px;display:grid;gap:12px}
-    .sk{height:10px;border-radius:6px;background:rgba(255,255,255,.07)}
-    .sk.title{height:22px;width:70%;background:var(--grad);opacity:.9}
-    .sk.w60{width:60%}.sk.w80{width:80%}.sk.w40{width:40%}
-    .sk-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
-    .sk-card{height:78px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
-    .sk-card:nth-child(2){background:rgba(63,193,176,.12)}
-    .code-card{
-      width:62%;right:-4%;bottom:2%;padding:18px 20px;background:rgba(16,17,20,.88);backdrop-filter:blur(10px);
-      border:1px solid rgba(255,107,44,.35);transform:translateZ(90px);
-      font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;font-size:.78rem;line-height:1.75;color:var(--muted);
-      box-shadow:calc(var(--sx,10px) * 1.6) calc(var(--sy,30px) * 1.6) 50px -12px rgba(0,0,0,.7);
-      transition:box-shadow .9s var(--ease)
-    }
-    .code-card .k{color:var(--orange-2)}.code-card .s{color:var(--teal)}.code-card .c{color:#6d6860}
-    .chip3d{
-      padding:.7rem 1rem;border-radius:14px;background:var(--g-800);border:1px solid var(--line);
-      display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;color:var(--bone);
-      box-shadow:calc(var(--sx,10px) * 1.3) calc(var(--sy,30px) * 1.3) 40px -10px rgba(0,0,0,.7);
-      transition:box-shadow .9s var(--ease)
-    }
-    .chip3d .ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(255,107,44,.15);color:var(--orange-2)}
-    .chip3d.c1{top:0;left:-6%;transform:translateZ(130px)}
-    .chip3d.c2{top:38%;right:-8%;transform:translateZ(60px)}
-    .chip3d.c2 .ico{background:rgba(63,193,176,.15);color:var(--teal)}
-    .ring{
-      inset:auto;width:150px;height:150px;left:-8%;bottom:-2%;border-radius:50%;
-      border:2px dashed rgba(255,193,94,.35);transform:translateZ(-60px);animation:spin 30s linear infinite
-    }
-    @keyframes spin{to{transform:translateZ(-60px) rotate(360deg)}}
-    .float{animation:float 7s ease-in-out infinite}
-    @keyframes float{50%{translate:0 -14px}}
-
-    /* ---------- Cinta de tecnologías ---------- */
-    .marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.015);overflow:hidden;padding:1.1rem 0}
-    .marquee-track{display:flex;gap:3rem;width:max-content;animation:scroll 38s linear infinite}
-    .marquee span{font-family:var(--f-display);font-size:1.05rem;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:3rem}
-    .marquee span::after{content:"✦";color:var(--orange);font-size:.8rem}
-    @keyframes scroll{to{transform:translateX(-50%)}}
-
-    /* ---------- Tarjetas con inclinación 3D ---------- */
-    .tilt{
-      --rx:0deg;--ry:0deg;--mx:50%;--my:50%;--sx:0px;--sy:18px;
-      transform:perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry)) translateZ(0);
-      transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .4s;
-      box-shadow:var(--sx) var(--sy) 40px -18px rgba(0,0,0,.75);
-      will-change:transform
-    }
-    .tilt.is-active{transition:transform .12s linear,box-shadow .12s linear,border-color .4s}
-    .tilt::after{ /* brillo que sigue al cursor */
-      content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
-      background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,138,61,.16),transparent 45%);
-      opacity:0;transition:opacity .4s
-    }
-    .tilt:hover::after{opacity:1}
-    .depth{transform:translateZ(40px)}
-
-    /* ---------- Servicios ---------- */
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-    .card{
-      position:relative;border-radius:var(--radius);padding:2rem;
-      background:linear-gradient(165deg,rgba(45,48,55,.55),rgba(27,29,34,.75));
-      border:1px solid var(--line);overflow:hidden
-    }
-    .card:hover{border-color:rgba(255,107,44,.45)}
-    .card .icon{
-      width:54px;height:54px;border-radius:15px;display:grid;place-items:center;margin-bottom:1.4rem;
-      background:linear-gradient(145deg,rgba(255,107,44,.22),rgba(255,107,44,.05));border:1px solid rgba(255,107,44,.3);color:var(--orange-2)
-    }
-    .card .icon svg{width:26px;height:26px}
-    .card h3{font-size:1.3rem;margin-bottom:.7rem}
-    .card p{color:var(--muted);font-size:.97rem}
-    .card .num{position:absolute;top:1.4rem;right:1.6rem;font-family:var(--f-display);font-size:.85rem;color:var(--g-600);font-weight:700}
-
-    /* ---------- Portfolio ---------- */
-    .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.4rem}
-    .filter{padding:.55rem 1.1rem;border-radius:99px;border:1px solid var(--line);color:var(--muted);font-size:.9rem;font-weight:500;transition:.3s}
-    .filter:hover{color:var(--bone);border-color:var(--g-600)}
-    .filter.active{background:var(--bone);color:var(--g-900);border-color:var(--bone)}
-    .works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-    .work{border-radius:var(--radius);overflow:hidden;background:var(--g-850);border:1px solid var(--line);position:relative;display:flex;flex-direction:column}
-    .work.hide{display:none}
-    .work.feature{grid-column:span 2}
-    .cover{
-      position:relative;aspect-ratio:16/10;overflow:hidden;display:grid;place-items:center;
-      background:var(--cover,linear-gradient(135deg,var(--g-700),var(--g-950)))
-    }
-    .work.feature .cover{aspect-ratio:auto;min-height:260px;flex:1}
-    .cover img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-    .work:hover .cover img{transform:scale(1.05)}
-    .cover-mark{font-family:var(--f-display);font-weight:700;font-size:clamp(2.2rem,4vw,3.4rem);letter-spacing:-.04em;color:rgba(243,237,229,.92);transform:translateZ(60px);text-align:center;line-height:1}
-    .cover-mark small{display:block;font-size:.8rem;letter-spacing:.2em;font-weight:600;text-transform:uppercase;margin-top:.7rem;color:rgba(243,237,229,.6)}
-    .cover::before{ /* textura de grilla sobre la portada */
-      content:"";position:absolute;inset:0;
-      background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
-      background-size:28px 28px;mask-image:linear-gradient(180deg,#000,transparent)
-    }
-    .work-body{padding:1.4rem 1.5rem 1.6rem}
-    .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
-    .tag{font-size:.72rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:.25rem .6rem;border-radius:6px;background:rgba(255,107,44,.12);color:var(--orange-2)}
-    .tag.teal{background:rgba(63,193,176,.12);color:var(--teal)}
-    .tag.soon{background:rgba(243,237,229,.07);color:var(--muted)}
-    .work h3{font-size:1.25rem;margin-bottom:.45rem}
-    .work p{color:var(--muted);font-size:.93rem}
-    .work-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:1rem;font-weight:600;font-size:.92rem;color:var(--orange-2)}
-    .work-link svg{width:16px;height:16px;transition:transform .3s}
-    .work-link:hover svg{transform:translate(3px,-3px)}
-
-    /* ---------- Proceso ---------- */
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:step}
-    .step{position:relative;padding:1.8rem 1.6rem;border-radius:var(--radius);border:1px solid var(--line);background:rgba(255,255,255,.02)}
-    .step::before{
-      counter-increment:step;content:"0" counter(step);display:block;font-family:var(--f-display);font-size:2.6rem;font-weight:700;
-      background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:.6rem;line-height:1
-    }
-    .step h3{font-size:1.15rem;margin-bottom:.5rem}
-    .step p{color:var(--muted);font-size:.93rem}
-
-    /* ---------- Sobre mí ---------- */
-    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
-    .portrait{position:relative;max-width:440px;margin-inline:auto;width:100%}
-    .portrait .frame{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1;border:1px solid rgba(255,255,255,.08);background:var(--g-800)}
-    .portrait .frame img{width:100%;height:100%;object-fit:cover}
-    .portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 55%,rgba(255,107,44,.28))}
-    .portrait .back{position:absolute;inset:0;border-radius:28px;border:2px solid var(--orange);transform:translate(22px,22px) translateZ(-40px);z-index:-1}
-    .portrait .sticker{
-      position:absolute;left:-18px;bottom:28px;transform:translateZ(70px);background:var(--bone);color:var(--g-900);
-      padding:.7rem 1rem;border-radius:14px;font-weight:600;font-size:.88rem;display:flex;align-items:center;gap:.5rem;
-      box-shadow:0 18px 40px -12px rgba(0,0,0,.6)
-    }
-    .about-text h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:1.3rem}
-    .about-text p{color:var(--muted);margin-bottom:1.1rem;font-size:1.04rem}
-    .about-text strong{color:var(--bone);font-weight:600}
-    .skills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
-    .skills li{padding:.45rem .85rem;border-radius:10px;background:var(--g-800);border:1px solid var(--line);font-size:.86rem;color:var(--text)}
-
-    /* ---------- FAQ ---------- */
-    .faq{max-width:820px;margin-inline:auto;display:grid;gap:.9rem}
-    .faq details{border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02);transition:border-color .3s,background .3s}
-    .faq details[open]{border-color:rgba(255,107,44,.4);background:rgba(255,107,44,.04)}
-    .faq summary{list-style:none;cursor:pointer;padding:1.25rem 1.5rem;font-family:var(--f-display);font-weight:600;font-size:1.08rem;color:var(--bone);display:flex;justify-content:space-between;align-items:center;gap:1rem}
-    .faq summary::-webkit-details-marker{display:none}
-    .faq summary::after{content:"+";font-size:1.5rem;color:var(--orange);transition:transform .3s var(--ease)}
-    .faq details[open] summary::after{transform:rotate(45deg)}
-    .faq details p{padding:0 1.5rem 1.4rem;color:var(--muted)}
-
-    /* ---------- Contacto ---------- */
-    .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:stretch}
-    .channels{display:grid;gap:1rem}
-    .channel{display:flex;align-items:center;gap:1.1rem;padding:1.3rem 1.4rem;border-radius:18px;background:var(--g-850);border:1px solid var(--line);position:relative;overflow:hidden}
-    .channel:hover{border-color:rgba(255,107,44,.45)}
-    .channel .ci{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex-shrink:0}
-    .channel .ci svg{width:26px;height:26px}
-    .ci.wa{background:rgba(37,211,102,.14);color:#3ddc84}
-    .ci.mail{background:rgba(255,107,44,.14);color:var(--orange-2)}
-    .ci.ig{background:linear-gradient(135deg,rgba(255,193,94,.2),rgba(255,107,44,.2),rgba(214,41,118,.2));color:#ff7aa8}
-    .channel small{display:block;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
-    .channel strong{font-family:var(--f-display);font-size:1.12rem;color:var(--bone);word-break:break-all}
-    .channel .arrow{margin-left:auto;color:var(--g-600);transition:transform .3s,color .3s}
-    .channel:hover .arrow{color:var(--orange);transform:translate(3px,-3px)}
-    .form{padding:2rem;border-radius:var(--radius);background:linear-gradient(165deg,rgba(45,48,55,.55),rgba(27,29,34,.8));border:1px solid var(--line)}
-    .form h3{font-size:1.4rem;margin-bottom:.35rem}
-    .form > p{color:var(--muted);font-size:.93rem;margin-bottom:1.5rem}
-    .field{margin-bottom:1.1rem}
-    .field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:.45rem;color:var(--text)}
-    .field input,.field select,.field textarea{
-      width:100%;padding:.85rem 1rem;border-radius:12px;background:rgba(16,17,20,.65);border:1px solid var(--line);
-      color:var(--bone);font:inherit;font-size:.97rem;transition:border-color .3s,box-shadow .3s
-    }
-    .field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
-    .field textarea{min-height:120px;resize:vertical}
-    .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,107,44,.18)}
-    .form-actions{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.4rem}
-    .btn-wa{background:#25D366;color:#0b2414;box-shadow:0 10px 28px -12px rgba(37,211,102,.8)}
-    .btn-wa:hover{transform:translateY(-3px);box-shadow:0 16px 34px -12px rgba(37,211,102,.9)}
-    .form-note{font-size:.8rem;color:var(--muted);margin-top:.9rem}
-
-    /* ---------- CTA final ---------- */
-    .cta-band{
-      border-radius:28px;padding:clamp(2.2rem,5vw,3.6rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;
-      background:radial-gradient(circle at 85% 20%,rgba(255,193,94,.35),transparent 45%),var(--grad);color:#1a1209;position:relative;overflow:hidden
-    }
-    .cta-band h2{color:#1a1209;font-size:clamp(1.7rem,3.6vw,2.6rem);max-width:620px}
-    .cta-band .btn{background:var(--g-900);color:var(--bone)}
-    .cta-band .btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px -12px rgba(0,0,0,.6)}
-
-    /* ---------- Footer ---------- */
-    .footer{border-top:1px solid var(--line);padding:3.2rem 0 2.2rem;margin-top:5rem;background:var(--g-950)}
-    .footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem;align-items:flex-start}
-    .footer p{color:var(--muted);font-size:.92rem;max-width:340px;margin-top:.8rem}
-    .footer nav{display:flex;flex-wrap:wrap;gap:1.4rem}
-    .footer nav a{color:var(--muted);font-size:.93rem}
-    .footer nav a:hover{color:var(--orange-2)}
-    .socials{display:flex;gap:.7rem}
-    .socials a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted);transition:.3s}
-    .socials a:hover{color:var(--orange-2);border-color:var(--orange);transform:translateY(-3px)}
-    .socials svg{width:20px;height:20px}
-    .copy{margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--line);color:var(--g-600);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
-    .copy span{color:var(--muted)}
-
-    /* ---------- WhatsApp flotante ---------- */
-    .wa-float{
-      position:fixed;right:20px;bottom:20px;z-index:900;width:60px;height:60px;border-radius:50%;
-      background:#25D366;color:#fff;display:grid;place-items:center;
-      box-shadow:0 14px 30px -8px rgba(37,211,102,.7);transition:transform .35s var(--ease)
-    }
-    .wa-float:hover{transform:scale(1.08) rotate(-6deg)}
-    .wa-float svg{width:30px;height:30px}
-    .wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ripple 2.4s infinite}
-    @keyframes ripple{to{transform:scale(1.6);opacity:0}}
-
-    /* ---------- Aparición al hacer scroll ---------- */
-    .reveal{opacity:0;translate:0 34px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
-    .reveal.in{opacity:1;translate:0 0}
-    .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
-
-    /* ---------- Responsive ---------- */
-    @media (max-width:1024px){
-      .services,.works{grid-template-columns:repeat(2,1fr)}
-      .steps{grid-template-columns:repeat(2,1fr)}
-      .hero-grid{grid-template-columns:1fr;text-align:center}
-      .hero-lead{margin-inline:auto}
-      .hero-cta,.hero-stats{justify-content:center}
-      .badge{margin-inline:auto}
-      .scene{min-height:380px;max-width:460px;margin-inline:auto;width:100%}
-      .about,.contact{grid-template-columns:1fr}
-    }
-    @media (max-width:820px){
-      .menu-btn{display:block}
-      .nav-links{
-        position:fixed;inset:76px 0 auto;flex-direction:column;gap:0;padding:1rem 4% 1.6rem;
-        background:rgba(22,23,27,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
-        transform:translateY(-12px);opacity:0;pointer-events:none;transition:.35s var(--ease)
-      }
-      .nav-links.open{transform:none;opacity:1;pointer-events:auto}
-      .nav-links li{width:100%}
-      .nav-links a:not(.btn){display:block;padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1.05rem}
-      .nav-links .btn{width:100%;margin-top:1rem;padding:.9rem}
-      .header.menu-open{background:rgba(22,23,27,.97)}
-    }
-    @media (max-width:640px){
-      .services,.works,.steps{grid-template-columns:1fr}
-      .work.feature{grid-column:auto}
-      .form-actions{grid-template-columns:1fr}
-      .hero-stats{gap:1.4rem}
-      .chip3d.c1{left:0}.chip3d.c2{right:0}
-      .code-card{width:72%;right:0;font-size:.7rem}
-      .portrait .sticker{left:8px}
-      .portrait .back{transform:translate(10px,10px)}
-      .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:left}
-      .hero-stats div{padding-left:.7rem}
-      .hero-stats strong{font-size:1.2rem}
-      .hero-stats span{font-size:.75rem;line-height:1.3;display:block}
-    }
-    @media (prefers-reduced-motion:reduce){
-      *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-      .reveal{opacity:1;translate:none}
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -567,10 +163,11 @@
       </button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#planes">Planes</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#docencia">Docencia</a></li>
         <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#faq">Preguntas</a></li>
+        <li><span class="lang" aria-label="Idioma"><a href="/" hreflang="es" lang="es" aria-current="true">ES</a><a href="/pt/" hreflang="pt" lang="pt">PT</a></span></li>
         <li><a href="#contacto" class="btn btn-primary">Hablemos</a></li>
       </ul>
     </div>
@@ -695,6 +292,71 @@
       </div>
     </section>
 
+    <!-- ================= PLANES =================
+         Para mostrar un precio: cambiá "A medida" por, por ejemplo,
+         "Desde US$ 250" y el texto del <span> de al lado.            -->
+    <section class="section" id="planes">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Planes</p>
+          <h2>Elegí el punto de <span class="grad-text">partida</span>.</h2>
+          <p>Tres formatos pensados para las necesidades más comunes. Todos se ajustan a tu proyecto y el presupuesto es sin costo.</p>
+        </div>
+        <div class="plans">
+          <article class="card plan tilt reveal">
+            <p class="plan-tag">Para lanzar</p>
+            <h3>Landing page</h3>
+            <p class="plan-desc">Una página enfocada en un objetivo: un producto, un servicio o un evento.</p>
+            <div class="price"><strong>A medida</strong><span>presupuesto sin costo</span></div>
+            <ul>
+              <li>Diseño a medida en una sola página</li>
+              <li>Botón de WhatsApp y formulario de contacto</li>
+              <li>Adaptada a celulares</li>
+              <li>SEO básico y alta en Google</li>
+              <li>Entrega estimada: 1 a 2 semanas</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/59891619677?text=Hola%20Enzo%2C%20me%20interesa%20el%20plan%20Landing%20page." target="_blank" rel="noopener">Consultar este plan</a>
+          </article>
+
+          <article class="card plan featured tilt reveal d1">
+            <span class="ribbon">Recomendado</span>
+            <p class="plan-tag">Para crecer</p>
+            <h3>Sitio profesional</h3>
+            <p class="plan-desc">Para comercios, profesionales e instituciones que necesitan una presencia completa.</p>
+            <div class="price"><strong>A medida</strong><span>presupuesto sin costo</span></div>
+            <ul>
+              <li>Hasta 5 secciones o páginas</li>
+              <li>Identidad visual y textos orientados a convertir</li>
+              <li>Galería, mapa, redes sociales y WhatsApp</li>
+              <li>SEO técnico, Search Console y Perfil de Empresa en Google</li>
+              <li>Capacitación para actualizar contenidos</li>
+              <li>Entrega estimada: 3 a 4 semanas</li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/59891619677?text=Hola%20Enzo%2C%20me%20interesa%20el%20plan%20Sitio%20profesional." target="_blank" rel="noopener">Consultar este plan</a>
+          </article>
+
+          <article class="card plan tilt reveal d2">
+            <p class="plan-tag">Para vender</p>
+            <h3>Tienda online</h3>
+            <p class="plan-desc">Tu catálogo abierto las 24 horas, con pedidos y pagos en línea.</p>
+            <div class="price"><strong>A medida</strong><span>presupuesto sin costo</span></div>
+            <ul>
+              <li>Catálogo con categorías y buscador</li>
+              <li>Carrito y pagos en línea</li>
+              <li>Pedidos también por WhatsApp</li>
+              <li>Panel para gestionar productos y stock</li>
+              <li>Entrega estimada: 4 a 6 semanas</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/59891619677?text=Hola%20Enzo%2C%20me%20interesa%20el%20plan%20Tienda%20online." target="_blank" rel="noopener">Consultar este plan</a>
+          </article>
+        </div>
+        <div class="plans-note reveal">
+          <span><strong>¿Ya tenés sitio?</strong> También hago mantenimiento mensual, rediseños y mejoras de velocidad y SEO.</span>
+          <a href="https://wa.me/59891619677?text=Hola%20Enzo%2C%20quiero%20consultar%20por%20mantenimiento%20o%20mejoras%20de%20mi%20sitio%20actual." target="_blank" rel="noopener">Consultar →</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= PORTFOLIO =================
          Para sumar un trabajo: copiá un <article class="work ..."> y cambiá
          data-cat (web | landing | tienda | educacion), la portada (img o
@@ -776,6 +438,51 @@
       </div>
     </section>
 
+    <!-- ================= DOCENCIA ================= -->
+    <section class="section teach" id="docencia">
+      <div class="container teach-grid">
+        <div class="teach-intro reveal">
+          <p class="eyebrow">Docencia y tecnología educativa</p>
+          <h2>También <span class="grad-text">enseño</span> lo que hago.</h2>
+          <p>Soy docente de <strong>Historia y Ciencias de la Computación</strong> en Uruguay. Diseño talleres y propuestas para instituciones educativas, colectivos docentes y organizaciones que quieren usar la tecnología con sentido crítico.</p>
+          <p>Cada propuesta se adapta al grupo, al nivel y al contexto de la institución.</p>
+          <p class="quote">La tecnología tiene que estar al servicio de las personas, no al revés.</p>
+          <ul class="formats" aria-label="Modalidades">
+            <li>Presencial en Artigas y la región</li>
+            <li>Virtual en todo Uruguay</li>
+            <li>Español · Português</li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/59891619677?text=Hola%20Enzo%2C%20quiero%20coordinar%20un%20taller%20o%20propuesta%20educativa." target="_blank" rel="noopener">Coordinar una propuesta</a>
+        </div>
+        <div class="workshops">
+          <article class="card workshop tilt reveal">
+            <div class="icon depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.3 6.3 4.9 4.9M19.1 19.1l-1.4-1.4M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></div>
+            <h3>Inteligencia artificial en el aula</h3>
+            <p>Usos pedagógicos de la IA, sus límites y sus sesgos. Cómo integrarla en la planificación sin perder el pensamiento crítico.</p>
+            <span class="who">Docentes · Equipos de dirección</span>
+          </article>
+          <article class="card workshop tilt reveal d1">
+            <div class="icon depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></div>
+            <h3>Programación y pensamiento computacional</h3>
+            <p>De la programación por bloques al código: resolver problemas, crear juegos y entender cómo funciona la tecnología.</p>
+            <span class="who">Estudiantes · Liceo y UTU</span>
+          </article>
+          <article class="card workshop tilt reveal">
+            <div class="icon depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M2 13v2M22 13v2"/></svg></div>
+            <h3>Robótica educativa</h3>
+            <p>Proyectos prácticos que combinan electrónica, programación y trabajo en equipo a partir de problemas reales.</p>
+            <span class="who">Estudiantes · Docentes</span>
+          </article>
+          <article class="card workshop tilt reveal d1">
+            <div class="icon depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M8 21h8"/></svg></div>
+            <h3>Web y comunicación digital</h3>
+            <p>Crear un sitio, comunicar un proyecto y cuidar la identidad digital. También desarrollo sitios para centros educativos.</p>
+            <span class="who">Estudiantes · Instituciones</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= PROCESO ================= -->
     <section class="section" id="proceso">
       <div class="container">
@@ -799,8 +506,8 @@
         <div class="portrait tilt reveal" style="--sy:30px">
           <div class="frame">
             <picture>
-              <source type="image/webp" srcset="img/enzo-roman-480.webp 480w, img/enzo-roman-800.webp 800w" sizes="(max-width:640px) 90vw, 440px">
-              <img src="img/enzo-roman-800.jpg" width="800" height="755" alt="Enzo Román Celada, desarrollador web de ER|devs" loading="lazy" decoding="async">
+              <source type="image/webp" srcset="/img/enzo-roman-480.webp 480w, /img/enzo-roman-800.webp 800w" sizes="(max-width:640px) 90vw, 440px">
+              <img src="/img/enzo-roman-800.jpg" width="800" height="755" alt="Enzo Román Celada, desarrollador web de ER|devs" loading="lazy" decoding="async">
             </picture>
           </div>
           <div class="back" aria-hidden="true"></div>
@@ -913,7 +620,7 @@
           <p>Desarrollo y diseño web en Uruguay. Sitios rápidos, con identidad y listos para Google.</p>
         </div>
         <nav aria-label="Pie de página">
-          <a href="#servicios">Servicios</a><a href="#portfolio">Portfolio</a><a href="#proceso">Proceso</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+          <a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#portfolio">Portfolio</a><a href="#docencia">Docencia</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a><a href="/pt/" hreflang="pt" lang="pt">Português</a>
         </nav>
         <div class="socials">
           <a href="https://wa.me/59891619677" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Z"/></svg></a>
@@ -932,118 +639,6 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.82 14.13c-.24.69-1.42 1.32-1.96 1.37-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.93-4.66-4.11-.13-.18-1.1-1.47-1.1-2.8 0-1.33.7-1.99.95-2.26.25-.27.54-.34.72-.34l.52.01c.17.01.39-.06.61.47.23.54.77 1.87.84 2.01.07.13.11.29.02.47-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.13.25.09 1.58.75 1.85.88.27.13.45.2.52.31.07.11.07.65-.17 1.33Z"/></svg>
   </a>
 
-  <script>
-  (() => {
-    const WA = '59891619677';
-    const MAIL = 'enzoromanal@gmail.com';
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    /* Header al hacer scroll */
-    const header = document.getElementById('header');
-    const onScroll = () => header.classList.toggle('scrolled', scrollY > 20);
-    addEventListener('scroll', onScroll, { passive: true }); onScroll();
-
-    /* Menú móvil */
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
-    const setMenu = open => {
-      navLinks.classList.toggle('open', open);
-      header.classList.toggle('menu-open', open);
-      menuBtn.setAttribute('aria-expanded', open);
-      menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
-    };
-    menuBtn.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
-    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-    addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-
-    /* Aparición al hacer scroll */
-    const io = new IntersectionObserver(entries => entries.forEach(en => {
-      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-    }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-    /* Inclinación 3D con sombra dinámica */
-    if (!reduce && finePointer) {
-      const MAX = 9;
-      document.querySelectorAll('.tilt').forEach(el => {
-        let raf;
-        el.addEventListener('pointermove', e => {
-          cancelAnimationFrame(raf);
-          raf = requestAnimationFrame(() => {
-            const r = el.getBoundingClientRect();
-            const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-            el.classList.add('is-active');
-            el.style.setProperty('--ry', ((px - .5) * MAX * 2).toFixed(2) + 'deg');
-            el.style.setProperty('--rx', ((.5 - py) * MAX * 2).toFixed(2) + 'deg');
-            el.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
-            el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-            // la sombra se desplaza al lado opuesto de la luz
-            el.style.setProperty('--sx', ((.5 - px) * 40).toFixed(1) + 'px');
-            el.style.setProperty('--sy', (18 + (.5 - py) * 30).toFixed(1) + 'px');
-          });
-        });
-        el.addEventListener('pointerleave', () => {
-          cancelAnimationFrame(raf);
-          el.classList.remove('is-active');
-          ['--rx','--ry','--sx','--sy','--mx','--my'].forEach(p => el.style.removeProperty(p));
-        });
-      });
-    }
-
-    /* Escena 3D del hero: sigue al cursor; en táctiles, vaivén suave */
-    const stage = document.getElementById('stage');
-    if (stage && !reduce) {
-      const apply = (x, y) => { // x,y entre -1 y 1
-        stage.style.setProperty('--ry', (-14 + x * 16).toFixed(2) + 'deg');
-        stage.style.setProperty('--rx', (8 - y * 12).toFixed(2) + 'deg');
-        stage.style.setProperty('--sx', (-x * 40).toFixed(1) + 'px');
-        stage.style.setProperty('--sy', (30 - y * 20).toFixed(1) + 'px');
-      };
-      if (finePointer) {
-        let raf;
-        addEventListener('pointermove', e => {
-          cancelAnimationFrame(raf);
-          raf = requestAnimationFrame(() => apply(e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1));
-        }, { passive: true });
-      } else {
-        let t = 0;
-        const loop = () => { t += .012; apply(Math.sin(t) * .7, Math.cos(t * .8) * .5); requestAnimationFrame(loop); };
-        requestAnimationFrame(loop);
-      }
-    }
-
-    /* Filtros del portfolio */
-    const filters = document.querySelectorAll('.filter');
-    filters.forEach(btn => btn.addEventListener('click', () => {
-      filters.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', b === btn); });
-      const f = btn.dataset.filter;
-      document.querySelectorAll('.work').forEach(w => w.classList.toggle('hide', f !== 'all' && w.dataset.cat !== f));
-    }));
-
-    /* Formulario: arma el mensaje y abre WhatsApp o el correo */
-    const form = document.getElementById('contactForm');
-    const note = document.getElementById('formNote');
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const via = e.submitter?.dataset.via || 'wa';
-      const name = form.nombre.value.trim(), type = form.tipo.value, msg = form.mensaje.value.trim();
-      if (!name || !msg) {
-        note.textContent = 'Completá tu nombre y contame un poco sobre el proyecto.';
-        (name ? form.mensaje : form.nombre).focus();
-        return;
-      }
-      const text = `Hola Enzo, soy ${name}.\nNecesito: ${type}.\n\n${msg}`;
-      note.textContent = '';
-      if (via === 'wa') {
-        window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-      } else {
-        location.href = `mailto:${MAIL}?subject=${encodeURIComponent('Consulta web: ' + type)}&body=${encodeURIComponent(text)}`;
-      }
-    });
-  })();
-  </script>
+  <script src="/assets/main.js" defer></script>
 </body>
 </html>
