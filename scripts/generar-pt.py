@@ -240,11 +240,16 @@ T = [
  # footer
  ('<p>Desarrollo y diseño web en Uruguay. Sitios rápidos, con identidad y listos para Google.</p>', '<p>Criação de sites no Uruguai e na fronteira com o Brasil. Sites rápidos, com identidade e prontos para o Google.</p>'),
  ('aria-label="Pie de página"', 'aria-label="Rodapé"'),
- ('<a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#portfolio">Portfolio</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a><a href="/pt/" hreflang="pt" lang="pt">Português</a>',
-  '<a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#portfolio">Portfólio</a><a href="#proceso">Processo</a><a href="#faq">Perguntas</a><a href="#contato">Contato</a><a href="/" hreflang="es" lang="es">Español</a>'),
+ ('<a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#portfolio">Portfolio</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a><a href="/blog/">Blog</a><a href="/diseno-web-artigas/">Diseño web en Artigas</a><a href="/pt/" hreflang="pt" lang="pt">Português</a>',
+  '<a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#portfolio">Portfólio</a><a href="#proceso">Processo</a><a href="#faq">Perguntas</a><a href="#contato">Contato</a><a href="/pt/criacao-de-sites-quarai/">Criação de sites em Quaraí</a><a href="/" hreflang="es" lang="es">Español</a>'),
  ('aria-label="Correo electrónico"', 'aria-label="E-mail"'),
  ('<span>Hecho a mano en Artigas, Uruguay 🇺🇾</span>', '<span>Feito à mão em Artigas, Uruguai 🇺🇾</span>'),
  ('aria-label="Escribir por WhatsApp"', 'aria-label="Falar pelo WhatsApp"'),
+ # franja de proyectos y blog
+ ('<!-- ================= PROYECTOS ================= -->', '<!-- ================= PROJETOS ================= -->'),
+ ('aria-label="Proyectos en los que trabajé"', 'aria-label="Projetos em que trabalhei"'),
+ ('<p>Proyectos en los que trabajé</p>', '<p>Projetos em que trabalhei</p>'),
+ ('        <li><a href="/blog/">Blog</a></li>\n', ''),
  # portfolio (trabajos reales)
  ('<!-- ================= PORTFOLIO =================\n         Para sumar un trabajo: copiá un <article class="work ..."> y cambiá\n         data-cat (web | medios | tienda | educacion), la imagen de\n         portada (800×500, en img/portfolio/), las etiquetas, el título, el texto y el enlace.          -->',
   '<!-- ================= PORTFÓLIO ================= -->'),

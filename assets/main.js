@@ -14,7 +14,8 @@
     subject: 'Consulta web: '
   };
 
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
 
   /* Header al hacer scroll */
   const header = document.getElementById('header');
@@ -101,7 +102,7 @@
   /* Formulario: arma el mensaje y abre WhatsApp o el correo */
   const form = document.getElementById('contactForm');
   const note = document.getElementById('formNote');
-  form.addEventListener('submit', e => {
+  if (form) form.addEventListener('submit', e => {
     e.preventDefault();
     const via = e.submitter?.dataset.via || 'wa';
     const name = form.nombre.value.trim(), type = form.tipo.value, msg = form.mensaje.value.trim();
