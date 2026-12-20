@@ -224,6 +224,7 @@ T = [
  # contacto
  ('<!-- ================= CONTACTO ================= -->', '<!-- ================= CONTATO ================= -->'),
  ('<section class="section" id="contacto">', '<section class="section" id="contato">'),
+ ('<span><small>Respuesta rápida</small><strong>Hablemos por WhatsApp</strong></span>', '<span><small>Resposta rápida</small><strong>Fale comigo no WhatsApp</strong></span>'),
  ('<p class="eyebrow">Contacto</p>', '<p class="eyebrow">Contato</p>'),
  ('<h2>Contame tu idea y la <span class="grad-text">hacemos realidad</span>.</h2>', '<h2>Me conte sua ideia e vamos <span class="grad-text">tirá-la do papel</span>.</h2>'),
  ('<p>Respondo personalmente. El camino más rápido es WhatsApp.</p>', '<p>Eu mesmo respondo. O caminho mais rápido é o WhatsApp.</p>'),
