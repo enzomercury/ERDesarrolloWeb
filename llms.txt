@@ -1,0 +1,39 @@
+# ER|devs
+
+> ER|devs es el estudio de diseño y desarrollo web de Enzo Román Celada, en Artigas, Uruguay, en la frontera con Quaraí (Brasil). Hace sitios web, landing pages, tiendas online, SEO y mantenimiento para comercios, profesionales, emprendimientos e instituciones de todo Uruguay y de la frontera con Brasil. Atiende en español y portugués. El presupuesto es a medida y sin costo.
+
+Datos clave:
+
+- Responsable: Enzo Román Celada, desarrollador web y docente de Historia y Ciencias de la Computación.
+- Ubicación: Artigas, Uruguay. Trabaja con clientes de la zona y, a distancia, de todo Uruguay y Brasil.
+- Idiomas: español y portugués.
+- Contacto: WhatsApp +598 91 619 677 (https://wa.me/59891619677) e Instagram @enzomercury (https://www.instagram.com/enzomercury/). El correo está en https://erdevs.com/#contacto.
+- Plazos habituales: landing page de 1 a 2 semanas; sitio profesional de 3 a 4 semanas; tienda online de 4 a 6 semanas.
+- Cada sitio se entrega adaptado a celulares, con SEO técnico (títulos, descripciones, datos estructurados, sitemap, Google Search Console) y optimización de velocidad.
+
+## Servicios
+
+- [Diseño y desarrollo web](https://erdevs.com/#servicios): sitios institucionales y profesionales a medida, con identidad visual propia.
+- [Landing pages](https://erdevs.com/#planes): páginas enfocadas en un objetivo (un producto, un servicio, una campaña o un evento).
+- [Tiendas online](https://erdevs.com/#planes): catálogo, pedidos y pagos en línea.
+- [SEO y velocidad](https://erdevs.com/#servicios): posicionamiento en Google, datos estructurados y tiempos de carga.
+- [Mantenimiento](https://erdevs.com/#servicios): actualizaciones, mejoras y soporte de sitios existentes.
+- [Proyectos educativos](https://erdevs.com/#servicios): sitios y plataformas para instituciones y proyectos de aula.
+
+## Páginas principales
+
+- [Inicio (español)](https://erdevs.com/): servicios, planes, portfolio, proceso de trabajo, preguntas frecuentes y contacto.
+- [Inicio (português)](https://erdevs.com/pt/): versão em português para clientes do Brasil.
+- [Diseño web en Artigas](https://erdevs.com/diseno-web-artigas/): servicio para comercios y profesionales de Artigas.
+- [Criação de sites em Quaraí](https://erdevs.com/pt/criacao-de-sites-quarai/): atendimento para Quaraí e a fronteira.
+- [Portfolio](https://erdevs.com/#portfolio): trabajos realizados (sitios web, medios digitales, tiendas, proyectos educativos y un mapa interactivo de memoria).
+
+## Blog
+
+- [¿Cuánto cuesta una página web en Uruguay?](https://erdevs.com/blog/cuanto-cuesta-una-pagina-web-en-uruguay/): qué influye en el precio de un sitio.
+- [¿Instagram o página web?](https://erdevs.com/blog/instagram-o-pagina-web/): diferencias y cuándo conviene cada uno.
+- [Cómo aparecer en Google con tu negocio local](https://erdevs.com/blog/como-aparecer-en-google-negocio-local/): pasos básicos de visibilidad local.
+
+## Optional
+
+- [Mapa del sitio](https://erdevs.com/sitemap.xml)

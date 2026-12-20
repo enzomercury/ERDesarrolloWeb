@@ -18,7 +18,8 @@ ld_pt = '''<script type="application/ld+json">
         "inLanguage": "pt-BR",
         "isPartOf": { "@id": "https://erdevs.com/#web" },
         "about": { "@id": "https://erdevs.com/#negocio" },
-        "description": "Criação de sites, landing pages e lojas virtuais para o Uruguai e a fronteira com o Brasil. Atendimento em português e espanhol."
+        "description": "Criação de sites, landing pages e lojas virtuais para o Uruguai e a fronteira com o Brasil. Atendimento em português e espanhol.",
+        "dateModified": "2026-12-20"
       },
       {
         "@type": "ProfessionalService",
@@ -28,7 +29,9 @@ ld_pt = '''<script type="application/ld+json">
         "telephone": "+59891619677",
         "email": "enzoromanal@gmail.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Artigas", "addressCountry": "UY" },
-        "areaServed": [ { "@type": "Country", "name": "Uruguai" }, { "@type": "Country", "name": "Brasil" } ],
+        "description": "Estúdio de criação de sites de Enzo Román Celada, em Artigas (Uruguai), na fronteira com Quaraí. Sites, landing pages, lojas virtuais, SEO e manutenção, em português e espanhol.",
+        "geo": { "@type": "GeoCoordinates", "latitude": -30.4, "longitude": -56.4667 },
+        "areaServed": [ { "@type": "City", "name": "Quaraí" }, { "@type": "City", "name": "Artigas" }, { "@type": "Country", "name": "Uruguai" }, { "@type": "Country", "name": "Brasil" } ],
         "availableLanguage": ["pt", "es"],
         "sameAs": ["https://www.instagram.com/enzomercury/"]
       },
@@ -37,6 +40,8 @@ ld_pt = '''<script type="application/ld+json">
         "mainEntity": [
           { "@type": "Question", "name": "Quanto tempo leva para um site ficar pronto?",
             "acceptedAnswer": { "@type": "Answer", "text": "Uma landing page costuma ficar pronta em 1 a 2 semanas. Um site institucional completo ou uma loja virtual leva de 3 a 6 semanas, conforme o conteúdo e as funcionalidades." } },
+          { "@type": "Question", "name": "Quanto custa um site?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Depende do tipo de site, da quantidade de seções e das funcionalidades de que você precisa. Cada orçamento é sob medida e gratuito: me conte seu projeto pelo WhatsApp e eu respondo com uma proposta." } },
           { "@type": "Question", "name": "O site vai aparecer no Google?",
             "acceptedAnswer": { "@type": "Answer", "text": "Sim. Todo site é entregue com SEO técnico: títulos e descrições, dados estruturados, sitemap, velocidade otimizada e cadastro no Google Search Console." } },
           { "@type": "Question", "name": "Você atende clientes do Brasil?",
@@ -71,9 +76,9 @@ s = s.replace('mailto:enzoromanal@gmail.com?subject=Consulta%20desde%20erdevs.co
 # 3) Text replacements: (spanish, portuguese). Each must exist.
 T = [
  ('<html lang="es-UY">', '<html lang="pt-BR">'),
- ('<title>ER|devs · Desarrollo y Diseño Web en Uruguay | Enzo Román Celada</title>', '<title>ER|devs · Criação de Sites no Uruguai e na Fronteira | Enzo Román Celada</title>'),
- ('content="Desarrollo y diseño web profesional en Uruguay: sitios web, landing pages, tiendas online y proyectos educativos. Sitios rápidos, optimizados para Google y adaptados a celulares. Escribime por WhatsApp."',
-  'content="Criação de sites profissionais no Uruguai e na fronteira com o Brasil: sites, landing pages, lojas virtuais e projetos educativos. Sites rápidos, otimizados para o Google e adaptados ao celular. Atendimento em português."'),
+ ('<title>ER|devs · Diseño y desarrollo web en Artigas y todo Uruguay | Enzo Román</title>', '<title>ER|devs · Criação de sites em Artigas, no Uruguai e na fronteira | Enzo Román</title>'),
+ ('content="Diseño y desarrollo web desde Artigas para todo Uruguay y la frontera con Brasil: sitios web, landing pages, tiendas online, SEO y mantenimiento. Sitios rápidos, visibles en Google y adaptados a celulares. Atención en español y portugués."',
+  'content="Criação de sites a partir de Artigas para todo o Uruguai e a fronteira com o Brasil: sites, landing pages, lojas virtuais, SEO e manutenção. Sites rápidos, visíveis no Google e adaptados ao celular. Atendimento em português e espanhol."'),
  ('<link rel="canonical" href="https://erdevs.com/">', '<link rel="canonical" href="https://erdevs.com/pt/">'),
  ('content="Artigas, Uruguay"', 'content="Artigas, Uruguai"'),
  ('<!-- Iconos -->', '<!-- Ícones -->'),
@@ -208,6 +213,8 @@ T = [
  ('<h2>Lo que más me <span class="grad-text">preguntan</span>.</h2>', '<h2>O que mais me <span class="grad-text">perguntam</span>.</h2>'),
  ('<summary>¿Cuánto tarda en estar lista una página web?</summary><p>Una landing page suele estar lista en 1 a 2 semanas. Un sitio institucional completo o una tienda online lleva entre 3 y 6 semanas, según el contenido y las funciones.</p>',
   '<summary>Quanto tempo leva para um site ficar pronto?</summary><p>Uma landing page costuma ficar pronta em 1 a 2 semanas. Um site institucional completo ou uma loja virtual leva de 3 a 6 semanas, conforme o conteúdo e as funcionalidades.</p>'),
+ ('<summary>¿Cuánto cuesta una página web?</summary><p>Depende del tipo de sitio, la cantidad de secciones y las funciones que necesites. Cada presupuesto es a medida y sin costo: contame tu proyecto por WhatsApp y te respondo con una propuesta. En el blog explico <a href="/blog/cuanto-cuesta-una-pagina-web-en-uruguay/">qué influye en el precio de una página web en Uruguay</a>.</p>',
+  '<summary>Quanto custa um site?</summary><p>Depende do tipo de site, da quantidade de seções e das funcionalidades de que você precisa. Cada orçamento é sob medida e gratuito: me conte seu projeto pelo WhatsApp e eu respondo com uma proposta. No blog explico <a href="/blog/cuanto-cuesta-una-pagina-web-en-uruguay/">o que influencia o preço de um site no Uruguai</a> (em espanhol).</p>'),
  ('<summary>¿El sitio va a aparecer en Google?</summary><p>Sí. Cada sitio se entrega con SEO técnico: títulos y descripciones, datos estructurados, sitemap, velocidad optimizada y alta en Google Search Console.</p>',
   '<summary>O site vai aparecer no Google?</summary><p>Sim. Todo site é entregue com SEO técnico: títulos e descrições, dados estruturados, sitemap, velocidade otimizada e cadastro no Google Search Console.</p>'),
  ('<summary>¿Trabajás con clientes de todo Uruguay?</summary><p>Sí. Trabajo a distancia con clientes de todo Uruguay y también de la frontera con Brasil, en español y portugués.</p>',
