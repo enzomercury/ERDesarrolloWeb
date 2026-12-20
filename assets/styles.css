@@ -559,6 +559,13 @@ h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.02em;c
   .slide-btn{width:42px;height:42px}
 }
 
+/* Etiqueta para diseños conceptuales del portfolio */
+.cover .concept{
+  position:absolute;top:12px;left:12px;z-index:1;padding:.32rem .7rem;border-radius:99px;
+  font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);
+  background:rgba(16,17,20,.78);border:1px solid rgba(255,193,94,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;translate:none}

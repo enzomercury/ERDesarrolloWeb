@@ -320,6 +320,7 @@ T = [
  ('<p>Portal del Grupo Pro Sitios de Memoria: los sitios, el recorrido, noticias, artículos y multimedia.</p>',
   '<p>Portal do Grupo Pro Sitios de Memoria: os locais, o percurso, notícias, artigos e multimídia.</p>'),
  ('<span class="tag">Sitio web</span>', '<span class="tag">Site</span>'),
+ ('<span class="concept">Concepto</span>', '<span class="concept">Conceito</span>'),
 ]
 missing = []
 for a, b in T:
