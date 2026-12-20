@@ -224,10 +224,12 @@ T = [
  # contacto
  ('<!-- ================= CONTACTO ================= -->', '<!-- ================= CONTATO ================= -->'),
  ('<section class="section" id="contacto">', '<section class="section" id="contato">'),
+ ('<span><small>Respuesta rápida</small><strong>Hablemos por WhatsApp</strong></span>', '<span><small>Resposta rápida</small><strong>Fale comigo no WhatsApp</strong></span>'),
  ('<p class="eyebrow">Contacto</p>', '<p class="eyebrow">Contato</p>'),
  ('<h2>Contame tu idea y la <span class="grad-text">hacemos realidad</span>.</h2>', '<h2>Me conte sua ideia e vamos <span class="grad-text">tirá-la do papel</span>.</h2>'),
  ('<p>Respondo personalmente. El camino más rápido es WhatsApp.</p>', '<p>Eu mesmo respondo. O caminho mais rápido é o WhatsApp.</p>'),
- ('<span><small>Correo</small>', '<span><small>E-mail</small>'),
+ ('<span><small>Correo</small><strong>Escribime un correo</strong></span>', '<span><small>E-mail</small><strong>Me envie um e-mail</strong></span>'),
+ ('<strong>Seguime en Instagram</strong>', '<strong>Me siga no Instagram</strong>'),
  ('<h3>Pedí tu presupuesto</h3>', '<h3>Peça seu orçamento</h3>'),
  ('<p>Completá los datos y elegí cómo enviarlos: se abre WhatsApp o tu correo con el mensaje listo.</p>', '<p>Preencha os dados e escolha como enviar: o WhatsApp ou o seu e-mail abre com a mensagem pronta.</p>'),
  ('<label for="f-name">Nombre</label>', '<label for="f-name">Nome</label>'),
