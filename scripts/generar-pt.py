@@ -171,34 +171,14 @@ T = [
  ('<strong>¿Ya tenés sitio?</strong> También hago mantenimiento mensual, rediseños y mejoras de velocidad y SEO.', '<strong>Já tem site?</strong> Também faço manutenção mensal, redesign e melhorias de velocidade e SEO.'),
  ('rel="noopener">Consultar →</a>', 'rel="noopener">Consultar →</a>'),
  # portfolio
- ('<!-- ================= PORTFOLIO =================\n         Para sumar un trabajo: copiá un <article class="work ..."> y cambiá\n         data-cat (web | landing | tienda | educacion), la portada (img o\n         --cover), las etiquetas, el título, el texto y el enlace.          -->',
-  '<!-- ================= PORTFÓLIO =================\n         Para adicionar um trabalho: copie um <article class="work ..."> e altere\n         data-cat (web | landing | tienda | educacion), a capa (img ou\n         --cover), as etiquetas, o título, o texto e o link.                   -->'),
  ('<p class="eyebrow">Portfolio</p>', '<p class="eyebrow">Portfólio</p>'),
  ('<h2>Trabajos con <span class="grad-text">identidad</span>.</h2>', '<h2>Trabalhos com <span class="grad-text">identidade</span>.</h2>'),
- ('<p>Cada proyecto parte de una pregunta: ¿qué tiene que sentir y hacer quien lo visita? Acá vas a encontrar casos reales y los proyectos en curso.</p>', '<p>Cada projeto parte de uma pergunta: o que quem visita precisa sentir e fazer? Aqui você encontra casos reais e projetos em andamento.</p>'),
  ('aria-label="Filtrar trabajos"', 'aria-label="Filtrar trabalhos"'),
  ('aria-pressed="true">Todos</button>', 'aria-pressed="true">Todos</button>'),
  ('data-filter="web" aria-pressed="false">Sitios web</button>', 'data-filter="web" aria-pressed="false">Sites</button>'),
  ('data-filter="tienda" aria-pressed="false">Tiendas</button>', 'data-filter="tienda" aria-pressed="false">Lojas</button>'),
  ('data-filter="educacion" aria-pressed="false">Educación</button>', 'data-filter="educacion" aria-pressed="false">Educação</button>'),
- ('<!-- Caso real: este mismo sitio -->', '<!-- Caso real: este próprio site -->'),
- ('<small>Identidad + sitio web</small>', '<small>Identidade + site</small>'),
- ('<span class="tag">Sitio web</span><span class="tag teal">SEO</span>', '<span class="tag">Site</span><span class="tag teal">SEO</span>'),
- ('<p>Identidad visual naranja y grafito, sitio de una página con efectos 3D, datos estructurados y contacto directo por WhatsApp.</p>', '<p>Identidade visual laranja e grafite, site de uma página com efeitos 3D, dados estruturados e contato direto pelo WhatsApp.</p>'),
- ('href="https://erdevs.com/">Estás acá', 'href="https://erdevs.com/pt/">Você está aqui'),
- ('<small>Plataforma educativa</small>', '<small>Plataforma educativa</small>'),
  ('<span class="tag teal">Educación</span>', '<span class="tag teal">Educação</span>'),
- ('<h3>Proyecto educativo</h3>', '<h3>Projeto educativo</h3>'),
- ('<p>Espacio reservado para un caso de plataforma o recurso educativo.</p>', '<p>Espaço reservado para um caso de plataforma ou recurso educativo.</p>'),
- ('<small>Lanzamiento</small>', '<small>Lançamento</small>'),
- ('<h3>Tu emprendimiento</h3>', '<h3>Seu negócio</h3>'),
- ('<p>Espacio reservado para el próximo caso de landing page.</p>', '<p>Espaço reservado para o próximo caso de landing page.</p>'),
- ('<small>Tienda online</small>', '<small>Loja virtual</small>'),
- ('<p>Espacio reservado para el próximo caso de comercio electrónico.</p>', '<p>Espaço reservado para o próximo caso de comércio eletrônico.</p>'),
- ('Medios<small>Portal de noticias</small>', 'Mídia<small>Portal de notícias</small>'),
- ('<span class="tag">Sitio web</span><span class="tag soon">', '<span class="tag">Site</span><span class="tag soon">'),
- ('<h3>Medio digital</h3>', '<h3>Veículo digital</h3>'),
- ('<p>Espacio reservado para un caso de portal de noticias o comunicación.</p>', '<p>Espaço reservado para um caso de portal de notícias ou comunicação.</p>'),
  # docencia
  ('<!-- ================= DOCENCIA ================= -->', '<!-- ================= EDUCAÇÃO ================= -->'),
  ('<p class="eyebrow">Docencia y tecnología educativa</p>', '<p class="eyebrow">Docência e tecnologia educacional</p>'),
@@ -218,9 +198,6 @@ T = [
  ('<h3>Programación y pensamiento computacional</h3>', '<h3>Programação e pensamento computacional</h3>'),
  ('<p>De la programación por bloques al código: resolver problemas, crear juegos y entender cómo funciona la tecnología.</p>', '<p>Da programação em blocos ao código: resolver problemas, criar jogos e entender como a tecnologia funciona.</p>'),
  ('<span class="who">Estudiantes · Liceo y UTU</span>', '<span class="who">Estudantes · Ensino médio e técnico</span>'),
- ('<h3>Robótica educativa</h3>', '<h3>Robótica educacional</h3>'),
- ('<p>Proyectos prácticos que combinan electrónica, programación y trabajo en equipo a partir de problemas reales.</p>', '<p>Projetos práticos que combinam eletrônica, programação e trabalho em equipe a partir de problemas reais.</p>'),
- ('<span class="who">Estudiantes · Docentes</span>', '<span class="who">Estudantes · Professores</span>'),
  ('<h3>Web y comunicación digital</h3>', '<h3>Web e comunicação digital</h3>'),
  ('<p>Crear un sitio, comunicar un proyecto y cuidar la identidad digital. También desarrollo sitios para centros educativos.</p>', '<p>Criar um site, comunicar um projeto e cuidar da identidade digital. Também desenvolvo sites para escolas.</p>'),
  ('<span class="who">Estudiantes · Instituciones</span>', '<span class="who">Estudantes · Instituições</span>'),
@@ -291,10 +268,43 @@ T = [
  ('aria-label="Correo electrónico"', 'aria-label="E-mail"'),
  ('<span>Hecho a mano en Artigas, Uruguay 🇺🇾</span>', '<span>Feito à mão em Artigas, Uruguai 🇺🇾</span>'),
  ('aria-label="Escribir por WhatsApp"', 'aria-label="Falar pelo WhatsApp"'),
+ # portfolio (trabajos reales)
+ ('<!-- ================= PORTFOLIO =================\n         Para sumar un trabajo: copiá un <article class="work ..."> y cambiá\n         data-cat (web | medios | tienda | educacion), la imagen de\n         portada (800×500, en img/portfolio/), las etiquetas, el título, el texto y el enlace.          -->',
+  '<!-- ================= PORTFÓLIO ================= -->'),
+ ('<p>Cada proyecto parte de una pregunta: ¿qué tiene que sentir y hacer quien lo visita? Estos son algunos de los sitios que diseñé y desarrollé.</p>',
+  '<p>Cada projeto parte de uma pergunta: o que quem visita precisa sentir e fazer? Estes são alguns dos sites que eu criei e desenvolvi.</p>'),
+ ('data-filter="medios" aria-pressed="false">Medios</button>', 'data-filter="medios" aria-pressed="false">Mídia</button>'),
+ ('alt="Página de inicio de EduConecta"', 'alt="Página inicial da EduConecta"'),
+ ('<span class="tag teal">Marketing educativo</span>', '<span class="tag teal">Marketing educacional</span>'),
+ ('<p>Sitio institucional para una agencia de comunicación y marketing especializada en educación, con identidad verde y llamados a la acción claros.</p>',
+  '<p>Site institucional para uma agência de comunicação e marketing especializada em educação, com identidade verde e chamadas para ação claras.</p>'),
+ ('alt="Crónica en El Cronista Digital con ficha histórica del jugador"', 'alt="Crônica no El Cronista Digital com ficha histórica do jogador"'),
+ ('<span class="tag">Medio digital</span><span class="tag teal">Periodismo</span>', '<span class="tag">Veículo digital</span><span class="tag teal">Jornalismo</span>'),
+ ('<p>Edición especial de crónica deportiva con narración por voz, ficha histórica interactiva y botones para compartir.</p>',
+  '<p>Edição especial de crônica esportiva com narração por voz, ficha histórica interativa e botões de compartilhamento.</p>'),
+ ('alt="Portada de Diario de comunicadores"', 'alt="Capa do Diario de comunicadores"'),
+ ('<span class="tag">Portafolio colectivo</span>', '<span class="tag">Portfólio coletivo</span>'),
+ ('<p>Portafolio colectivo de estudiantes del CTT en Comunicación Social del Centro Pedro Figari de Artigas: radio, audiovisual, crónicas y fotografía.</p>',
+  '<p>Portfólio coletivo de estudantes do curso técnico em Comunicação Social do Centro Pedro Figari, em Artigas: rádio, audiovisual, crônicas e fotografia.</p>'),
+ ('alt="Sitio de Ciencias de la Computación del Liceo Tacuabé"', 'alt="Site de Ciência da Computação do Liceo Tacuabé"'),
+ ('<span class="tag">Proyectos de aula</span>', '<span class="tag">Projetos de aula</span>'),
+ ('<h3>Ciencias de la Computación · Liceo Tacuabé</h3>', '<h3>Ciência da Computação · Liceo Tacuabé</h3>'),
+ ('<p>Sitio de proyectos 2025 de 7.º, 8.º y 9.º: podcast sobre inteligencia artificial, galería de proceso y resultados.</p>',
+  '<p>Site dos projetos de 2025 do 7.º, 8.º e 9.º ano: podcast sobre inteligência artificial, galeria do processo e resultados.</p>'),
+ ('alt="Tienda online de Artdukiria Creaciones"', 'alt="Loja virtual da Artdukiria Creaciones"'),
+ ('<span class="tag">Tienda online</span><span class="tag teal">Emprendimiento</span>', '<span class="tag">Loja virtual</span><span class="tag teal">Empreendimento</span>'),
+ ('<p>Tienda de piezas artesanales en trapillo hechas en Artigas, con catálogo, pedidos personalizados y carrito.</p>',
+  '<p>Loja de peças artesanais em fio de malha feitas em Artigas, com catálogo, pedidos personalizados e carrinho.</p>'),
+ ('alt="Sección de noticias de Sitios de Memoria de Artigas"', 'alt="Seção de notícias dos Sitios de Memoria de Artigas"'),
+ ('<span class="tag">Sitio web</span><span class="tag teal">Memoria y DD. HH.</span>', '<span class="tag">Site</span><span class="tag teal">Memória e direitos humanos</span>'),
+ ('<span class="tag">Sitio web</span><span class="tag teal">Marketing', '<span class="tag">Site</span><span class="tag teal">Marketing'),
+ ('<p>Portal del Grupo Pro Sitios de Memoria: los sitios, el recorrido, noticias, artículos y multimedia.</p>',
+  '<p>Portal do Grupo Pro Sitios de Memoria: os locais, o percurso, notícias, artigos e multimídia.</p>'),
 ]
+missing = []
 for a, b in T:
     n = s.count(a)
-    if n == 0: raise SystemExit('NO ENCONTRADO: ' + a[:90])
+    if n == 0: missing.append(a[:90]); continue
     s = s.replace(a, b)
 
 # Remaining anchors / repeated strings
@@ -302,5 +312,6 @@ s = s.replace('href="#contacto"', 'href="#contato"').replace('href="#servicios"'
 s = s.replace('<strong>A medida</strong><span>presupuesto sin costo</span>', '<strong>Sob medida</strong><span>orçamento gratuito</span>')
 s = s.replace('>Consultar este plan</a>', '>Consultar este plano</a>')
 s = s.replace('<span class="tag soon">Próximamente</span>', '<span class="tag soon">Em breve</span>')
+if missing: raise SystemExit('NO ENCONTRADOS:\n' + '\n'.join(missing))
 open(dst, 'w', encoding='utf-8').write(s)
 print('ok')

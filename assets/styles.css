@@ -442,6 +442,7 @@ h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.02em;c
 .workshops{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
 .workshop .icon{background:linear-gradient(145deg,rgba(63,193,176,.22),rgba(63,193,176,.05));border-color:rgba(63,193,176,.35);color:var(--teal)}
 .workshop:hover{border-color:rgba(63,193,176,.5)}
+@media (min-width:641px){.workshops .workshop:last-child:nth-child(odd){grid-column:span 2}}
 .workshop .who{display:inline-block;margin-top:.9rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
 
 @media (max-width:1024px){
