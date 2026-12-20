@@ -301,16 +301,16 @@ h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.02em;c
 
 /* ---------- Contacto ---------- */
 .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:stretch}
-.channels{display:grid;gap:1rem}
-.channel{display:flex;align-items:center;gap:1.1rem;padding:1.3rem 1.4rem;border-radius:18px;background:var(--g-850);border:1px solid var(--line);position:relative;overflow:hidden}
+.channels{display:grid;gap:.8rem;align-content:center}
+.channel{display:flex;align-items:center;gap:.9rem;padding:.85rem 1.1rem;border-radius:16px;background:var(--g-850);border:1px solid var(--line);position:relative;overflow:hidden}
 .channel:hover{border-color:rgba(255,107,44,.45)}
-.channel .ci{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex-shrink:0}
-.channel .ci svg{width:26px;height:26px}
+.channel .ci{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex-shrink:0}
+.channel .ci svg{width:22px;height:22px}
 .ci.wa{background:rgba(37,211,102,.14);color:#3ddc84}
 .ci.mail{background:rgba(255,107,44,.14);color:var(--orange-2)}
 .ci.ig{background:linear-gradient(135deg,rgba(255,193,94,.2),rgba(255,107,44,.2),rgba(214,41,118,.2));color:#ff7aa8}
-.channel small{display:block;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
-.channel strong{font-family:var(--f-display);font-size:1.12rem;color:var(--bone);word-break:break-all}
+.channel small{display:block;font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.channel strong{font-family:var(--f-display);font-size:1rem;color:var(--bone);word-break:break-all}
 .channel .arrow{margin-left:auto;color:var(--g-600);transition:transform .3s,color .3s}
 .channel:hover .arrow{color:var(--orange);transform:translate(3px,-3px)}
 .form{padding:2rem;border-radius:var(--radius);background:linear-gradient(165deg,rgba(45,48,55,.55),rgba(27,29,34,.8));border:1px solid var(--line)}
