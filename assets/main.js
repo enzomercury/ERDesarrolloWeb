@@ -151,7 +151,66 @@
     filters.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', b === btn); });
     const f = btn.dataset.filter;
     document.querySelectorAll('.work').forEach(w => w.classList.toggle('hide', f !== 'all' && w.dataset.cat !== f));
+    document.dispatchEvent(new CustomEvent('works:filtered'));
   }));
+
+  /* Portfolio deslizable: flechas, barra de progreso y avance automático
+     que se pausa cuando la persona interactúa o la sección no está a la vista */
+  const track = document.querySelector('.works');
+  if (track) {
+    const S = PT ? { prev: 'Trabalho anterior', next: 'Próximo trabalho' } : { prev: 'Trabajo anterior', next: 'Trabajo siguiente' };
+    const slider = document.createElement('div');
+    slider.className = 'works-slider';
+    track.parentNode.insertBefore(slider, track);
+    slider.appendChild(track);
+    track.setAttribute('tabindex', '0');
+    track.querySelectorAll('.work').forEach(w => w.classList.add('in'));
+    const arrow = (cls, label, d) => `<button type="button" class="slide-btn ${cls}" aria-label="${label}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg></button>`;
+    const ui = document.createElement('div');
+    ui.className = 'slider-ui';
+    ui.innerHTML = arrow('prev', S.prev, 'm15 6-6 6 6 6') + '<div class="slider-bar" aria-hidden="true"><span></span></div>' + arrow('next', S.next, 'm9 6 6 6-6 6');
+    slider.appendChild(ui);
+    const bar = ui.querySelector('.slider-bar span');
+    const behavior = reduce ? 'auto' : 'smooth';
+    const step = () => {
+      const card = [...track.children].find(c => !c.classList.contains('hide'));
+      return card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth;
+    };
+    const max = () => track.scrollWidth - track.clientWidth;
+    const atEnd = () => track.scrollLeft >= max() - 4;
+    const go = dir => {
+      if (dir > 0 && atEnd()) track.scrollTo({ left: 0, behavior });
+      else if (dir < 0 && track.scrollLeft <= 4) track.scrollTo({ left: max(), behavior });
+      else track.scrollBy({ left: dir * step(), behavior });
+    };
+    const update = () => {
+      const m = max();
+      const vis = m > 0 ? track.clientWidth / track.scrollWidth : 1;
+      bar.style.width = (vis * 100) + '%';
+      bar.style.transform = `translateX(${m > 0 ? (track.scrollLeft / m) * (1 / vis - 1) * 100 : 0}%)`;
+      ui.classList.toggle('is-static', m <= 4);
+    };
+    track.addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', update);
+    document.addEventListener('works:filtered', () => { track.scrollTo({ left: 0 }); update(); });
+    update();
+
+    let paused = false, visible = false, resumeAt = 0;
+    const hold = () => { resumeAt = Date.now() + 9000; };
+    ui.querySelector('.prev').addEventListener('click', () => { hold(); go(-1); });
+    ui.querySelector('.next').addEventListener('click', () => { hold(); go(1); });
+    track.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); hold(); go(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); hold(); go(-1); }
+    });
+    ['pointerenter', 'focusin'].forEach(ev => slider.addEventListener(ev, () => { paused = true; }));
+    ['pointerleave', 'focusout'].forEach(ev => slider.addEventListener(ev, () => { paused = false; }));
+    ['touchstart', 'wheel'].forEach(ev => track.addEventListener(ev, hold, { passive: true }));
+    if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: .35 }).observe(slider);
+    if (!reduce) setInterval(() => {
+      if (visible && !paused && !document.hidden && Date.now() > resumeAt && max() > 4) go(1);
+    }, 4500);
+  }
 
   /* Formulario: arma el mensaje y abre WhatsApp o el correo */
   const form = document.getElementById('contactForm');
