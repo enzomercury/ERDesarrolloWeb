@@ -45,7 +45,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Pré-carregamento da foto -->
-  <link rel="preload" as="image" href="/img/enzo-roman-800.webp" type="image/webp">
 
   <!-- ============ Dados estruturados (Google) ============ -->
   <script type="application/ld+json">
@@ -404,13 +403,18 @@
     <section class="section" id="sobre-mim">
       <div class="container about">
         <div class="portrait tilt reveal" style="--sy:30px">
+          <div class="back" aria-hidden="true"></div>
+          <div class="orbit" aria-hidden="true"></div>
           <div class="frame">
-            <picture>
-              <source type="image/webp" srcset="/img/enzo-roman-480.webp 480w, /img/enzo-roman-800.webp 800w" sizes="(max-width:640px) 90vw, 440px">
-              <img src="/img/enzo-roman-800.jpg" width="800" height="755" alt="Enzo Román Celada, desenvolvedor web da ER|devs" loading="lazy" decoding="async">
+            <picture class="ph is-on">
+              <source type="image/webp" srcset="/img/enzo-1-400.webp 400w, /img/enzo-1-720.webp 720w" sizes="(max-width:640px) 72vw, 360px">
+              <img src="/img/enzo-1-720.jpg" width="720" height="720" alt="Enzo Román Celada, desenvolvedor web da ER|devs" loading="lazy" decoding="async">
+            </picture>
+            <picture class="ph">
+              <source type="image/webp" srcset="/img/enzo-2-400.webp 400w, /img/enzo-2-720.webp 720w" sizes="(max-width:640px) 72vw, 360px">
+              <img src="/img/enzo-2-720.jpg" width="720" height="720" alt="Enzo Román Celada, desenvolvedor web da ER|devs" loading="lazy" decoding="async">
             </picture>
           </div>
-          <div class="back" aria-hidden="true"></div>
           <div class="sticker"><span aria-hidden="true">📍</span> Artigas, Uruguai</div>
         </div>
         <div class="about-text reveal d1">
