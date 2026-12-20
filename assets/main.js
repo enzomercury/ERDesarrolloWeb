@@ -91,6 +91,26 @@
     }
   }
 
+  /* Sobre mí: las fotos se alternan con un fundido, a intervalos al azar */
+  const fotos = document.querySelectorAll('.portrait .ph');
+  if (fotos.length > 1) {
+    let actual = Math.floor(Math.random() * fotos.length);
+    const mostrar = i => fotos.forEach((f, j) => f.classList.toggle('is-on', j === i));
+    mostrar(actual);
+    const siguiente = () => {
+      setTimeout(() => {
+        if (!document.hidden) {
+          let n;
+          do { n = Math.floor(Math.random() * fotos.length); } while (n === actual);
+          actual = n;
+          mostrar(actual);
+        }
+        siguiente();
+      }, 4500 + Math.random() * 5000);
+    };
+    siguiente();
+  }
+
   /* Celular: servicios y planes contraídos, se abren al tocar.
      En pantallas grandes los botones están ocultos y todo se ve abierto. */
   const L = PT
