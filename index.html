@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ============ SEO ============ -->
-  <title>ER|devs · Desarrollo y Diseño Web en Uruguay | Enzo Román Celada</title>
-  <meta name="description" content="Desarrollo y diseño web profesional en Uruguay: sitios web, landing pages, tiendas online y proyectos educativos. Sitios rápidos, optimizados para Google y adaptados a celulares. Escribime por WhatsApp.">
+  <title>ER|devs · Diseño y desarrollo web en Artigas y todo Uruguay | Enzo Román</title>
+  <meta name="description" content="Diseño y desarrollo web desde Artigas para todo Uruguay y la frontera con Brasil: sitios web, landing pages, tiendas online, SEO y mantenimiento. Sitios rápidos, visibles en Google y adaptados a celulares. Atención en español y portugués.">
   <meta name="author" content="Enzo Román Celada">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://erdevs.com/">
@@ -52,6 +52,22 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebPage",
+        "@id": "https://erdevs.com/#pagina",
+        "url": "https://erdevs.com/",
+        "name": "ER|devs · Diseño y desarrollo web en Artigas y todo Uruguay | Enzo Román",
+        "description": "Diseño y desarrollo web desde Artigas para todo Uruguay y la frontera con Brasil: sitios web, landing pages, tiendas online, SEO y mantenimiento. Sitios rápidos, visibles en Google y adaptados a celulares. Atención en español y portugués.",
+        "inLanguage": "es-UY",
+        "isPartOf": {
+          "@id": "https://erdevs.com/#web"
+        },
+        "about": {
+          "@id": "https://erdevs.com/#negocio"
+        },
+        "primaryImageOfPage": "https://erdevs.com/img/og-image.jpg",
+        "dateModified": "2026-12-20"
+      },
+      {
         "@type": "ProfessionalService",
         "@id": "https://erdevs.com/#negocio",
         "name": "ER|devs",
@@ -59,7 +75,7 @@
         "url": "https://erdevs.com/",
         "logo": "https://erdevs.com/img/apple-touch-icon.png",
         "image": "https://erdevs.com/img/og-image.jpg",
-        "description": "Desarrollo y diseño web en Uruguay: sitios web, landing pages, tiendas online, SEO y proyectos educativos digitales.",
+        "description": "Estudio de diseño y desarrollo web de Enzo Román Celada, en Artigas (Uruguay). Hace sitios web, landing pages, tiendas online, SEO y mantenimiento para comercios, profesionales, emprendimientos e instituciones de todo Uruguay y la frontera con Brasil, en español y portugués.",
         "telephone": "+59891619677",
         "email": "enzoromanal@gmail.com",
         "priceRange": "$$",
@@ -70,48 +86,192 @@
           "addressCountry": "UY"
         },
         "areaServed": [
-          { "@type": "Country", "name": "Uruguay" },
-          { "@type": "Country", "name": "Brasil" }
+          {
+            "@type": "City",
+            "name": "Artigas",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Uruguay"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Quaraí",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Brasil"
+            }
+          },
+          {
+            "@type": "Country",
+            "name": "Uruguay"
+          },
+          {
+            "@type": "Country",
+            "name": "Brasil"
+          }
         ],
-        "availableLanguage": ["es", "pt"],
-        "founder": { "@id": "https://erdevs.com/#enzo" },
-        "sameAs": ["https://www.instagram.com/enzomercury/"],
+        "availableLanguage": [
+          "es",
+          "pt"
+        ],
+        "founder": {
+          "@id": "https://erdevs.com/#enzo"
+        },
+        "sameAs": [
+          "https://www.instagram.com/enzomercury/"
+        ],
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+59891619677",
           "contactType": "customer service",
-          "availableLanguage": ["es", "pt"]
+          "availableLanguage": [
+            "es",
+            "pt"
+          ]
         },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Servicios de desarrollo web",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño y desarrollo de sitios web" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing pages" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tiendas online (e-commerce)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Optimización SEO y velocidad" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mantenimiento web" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas y proyectos educativos" } }
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Diseño y desarrollo de sitios web",
+                "description": "Sitios institucionales y profesionales a medida, adaptados a celulares, con identidad visual propia y SEO técnico.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Landing pages",
+                "description": "Páginas de una sola sección enfocadas en un objetivo: un producto, un servicio, una campaña o un evento.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tiendas online (e-commerce)",
+                "description": "Catálogo, pedidos y pagos en línea para vender las 24 horas.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Optimización SEO y velocidad",
+                "description": "Mejoras de posicionamiento en Google, datos estructurados, Search Console y tiempos de carga.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mantenimiento web",
+                "description": "Actualizaciones, respaldos, mejoras y soporte para sitios existentes.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plataformas y proyectos educativos",
+                "description": "Sitios y plataformas para instituciones educativas, proyectos de aula y portafolios colectivos.",
+                "provider": {
+                  "@id": "https://erdevs.com/#negocio"
+                },
+                "areaServed": "Uruguay y Brasil"
+              }
+            }
           ]
-        }
+        },
+        "slogan": "Sitios web con identidad, rápidos y visibles en Google.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -30.4,
+          "longitude": -56.4667
+        },
+        "knowsLanguage": [
+          "es",
+          "pt"
+        ],
+        "knowsAbout": [
+          "Diseño web",
+          "Desarrollo web",
+          "Landing pages",
+          "Tiendas online",
+          "SEO",
+          "Velocidad web",
+          "Accesibilidad web",
+          "Inteligencia artificial"
+        ]
       },
       {
         "@type": "Person",
         "@id": "https://erdevs.com/#enzo",
         "name": "Enzo Román Celada",
-        "jobTitle": "Desarrollador web y docente",
+        "jobTitle": "Desarrollador web",
         "image": "https://erdevs.com/img/enzo-1-720.jpg",
         "url": "https://erdevs.com/",
-        "sameAs": ["https://www.instagram.com/enzomercury/"],
-        "knowsAbout": ["Desarrollo web", "Diseño web", "SEO", "Inteligencia artificial", "Educación", "Historia"]
+        "sameAs": [
+          "https://www.instagram.com/enzomercury/"
+        ],
+        "knowsAbout": [
+          "Desarrollo web",
+          "Diseño web",
+          "SEO",
+          "Inteligencia artificial",
+          "Educación",
+          "Historia"
+        ],
+        "worksFor": {
+          "@id": "https://erdevs.com/#negocio"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Artigas, Uruguay"
+        },
+        "knowsLanguage": [
+          "es",
+          "pt"
+        ],
+        "description": "Desarrollador web y docente de Historia y Ciencias de la Computación en Artigas, Uruguay. Fundador de ER|devs."
       },
       {
         "@type": "WebSite",
         "@id": "https://erdevs.com/#web",
         "url": "https://erdevs.com/",
         "name": "ER|devs",
-        "inLanguage": ["es-UY", "pt-BR"],
-        "publisher": { "@id": "https://erdevs.com/#negocio" }
+        "inLanguage": [
+          "es-UY",
+          "pt-BR"
+        ],
+        "publisher": {
+          "@id": "https://erdevs.com/#negocio"
+        }
       },
       {
         "@type": "FAQPage",
@@ -119,22 +279,145 @@
           {
             "@type": "Question",
             "name": "¿Cuánto tarda en estar lista una página web?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Una landing page suele estar lista en 1 a 2 semanas. Un sitio institucional completo o una tienda online lleva entre 3 y 6 semanas, según el contenido y las funciones." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una landing page suele estar lista en 1 a 2 semanas. Un sitio institucional completo o una tienda online lleva entre 3 y 6 semanas, según el contenido y las funciones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta una página web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende del tipo de sitio, la cantidad de secciones y las funciones que necesites. Cada presupuesto es a medida y sin costo: contame tu proyecto por WhatsApp y te respondo con una propuesta."
+            }
           },
           {
             "@type": "Question",
             "name": "¿El sitio va a aparecer en Google?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada sitio se entrega con SEO técnico: títulos y descripciones, datos estructurados, sitemap, velocidad optimizada y alta en Google Search Console." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Cada sitio se entrega con SEO técnico: títulos y descripciones, datos estructurados, sitemap, velocidad optimizada y alta en Google Search Console."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Trabajás con clientes de todo Uruguay?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajo a distancia con clientes de todo Uruguay y también de la frontera con Brasil, en español y portugués." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Trabajo a distancia con clientes de todo Uruguay y también de la frontera con Brasil, en español y portugués."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Puedo actualizar el contenido después?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Podés contratar un plan de mantenimiento o recibir una capacitación para hacer cambios por tu cuenta." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Podés contratar un plan de mantenimiento o recibir una capacitación para hacer cambios por tu cuenta."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://erdevs.com/#portfolio",
+        "name": "Portfolio de ER|devs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Ousia",
+              "description": "Portfolio del diseñador gráfico Alexander Silveira: identidad violeta y verde, piezas en 3D, proyectos y un caso de estudio de la marca.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "EduConecta",
+              "description": "Sitio institucional para una agencia de comunicación y marketing especializada en educación, con identidad verde y llamados a la acción claros.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "El Cronista Digital",
+              "description": "Edición especial de crónica deportiva con narración por voz, ficha histórica interactiva y botones para compartir.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Diario de comunicadores",
+              "description": "Portafolio colectivo de estudiantes del CTT en Comunicación Social del Centro Pedro Figari de Artigas: radio, audiovisual, crónicas y fotografía.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Ciencias de la Computación · Liceo Tacuabé",
+              "description": "Sitio de proyectos 2025 de 7.º, 8.º y 9.º: podcast sobre inteligencia artificial, galería de proceso y resultados.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Artdukiria Creaciones",
+              "description": "Tienda de piezas artesanales en trapillo hechas en Artigas, con catálogo, pedidos personalizados y carrito.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Sitios de Memoria de Artigas",
+              "description": "Portal del Grupo Pro Sitios de Memoria: los sitios, el recorrido, noticias, artículos y multimedia.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Mapa interactivo",
+              "description": "Mapa interactivo con diez señales: dónde se detuvo y se torturó, y dónde se resistió y se recuerda. Con filtros, recorrido en orden y ubicación del visitante.",
+              "creator": {
+                "@id": "https://erdevs.com/#negocio"
+              }
+            }
           }
         ]
       }
@@ -511,6 +794,7 @@
         </div>
         <div class="faq">
           <details class="reveal"><summary>¿Cuánto tarda en estar lista una página web?</summary><p>Una landing page suele estar lista en 1 a 2 semanas. Un sitio institucional completo o una tienda online lleva entre 3 y 6 semanas, según el contenido y las funciones.</p></details>
+          <details class="reveal"><summary>¿Cuánto cuesta una página web?</summary><p>Depende del tipo de sitio, la cantidad de secciones y las funciones que necesites. Cada presupuesto es a medida y sin costo: contame tu proyecto por WhatsApp y te respondo con una propuesta. En el blog explico <a href="/blog/cuanto-cuesta-una-pagina-web-en-uruguay/">qué influye en el precio de una página web en Uruguay</a>.</p></details>
           <details class="reveal"><summary>¿El sitio va a aparecer en Google?</summary><p>Sí. Cada sitio se entrega con SEO técnico: títulos y descripciones, datos estructurados, sitemap, velocidad optimizada y alta en Google Search Console.</p></details>
           <details class="reveal"><summary>¿Trabajás con clientes de todo Uruguay?</summary><p>Sí. Trabajo a distancia con clientes de todo Uruguay y también de la frontera con Brasil, en español y portugués.</p></details>
           <details class="reveal"><summary>¿Puedo actualizar el contenido después?</summary><p>Sí. Podés contratar un plan de mantenimiento o recibir una capacitación para hacer cambios por tu cuenta.</p></details>
