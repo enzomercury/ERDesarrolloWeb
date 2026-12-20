@@ -85,8 +85,8 @@ def page(lang, path, title, desc, body, ld, og_type='website', crumbs=None):
   <header class="header" id="header">
     <div class="container nav">
       <a href="{t['home']}" class="logo" aria-label="{t['logo']}">
-        <span class="logo-mark" aria-hidden="true">ER</span>
-        <span>ER<span class="bar">|</span>devs</span>
+        <img class="logo-mark" src="/favicon.svg" width="36" height="36" alt="">
+        <span><span class="bar">&lt;</span>ER<span class="bar">/&gt;</span> devs</span>
       </a>
       <button class="menu-btn" id="menuBtn" aria-label="{t['menu']}" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
@@ -106,7 +106,7 @@ def page(lang, path, title, desc, body, ld, og_type='website', crumbs=None):
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="{t['home']}" class="logo"><span class="logo-mark" aria-hidden="true">ER</span><span>ER<span class="bar">|</span>devs</span></a>
+          <a href="{t['home']}" class="logo"><img class="logo-mark" src="/favicon.svg" width="36" height="36" alt=""><span><span class="bar">&lt;</span>ER<span class="bar">/&gt;</span> devs</span></a>
           <p>{t['foot']}</p>
         </div>
         <nav aria-label="{t['footlabel']}">
