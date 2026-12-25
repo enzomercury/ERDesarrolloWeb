@@ -26,7 +26,7 @@ Datos clave:
 - [Inicio (português)](https://erdevs.com/pt/): versão em português para clientes do Brasil.
 - [Diseño web en Artigas](https://erdevs.com/diseno-web-artigas/): servicio para comercios y profesionales de Artigas.
 - [Criação de sites em Quaraí](https://erdevs.com/pt/criacao-de-sites-quarai/): atendimento para Quaraí e a fronteira.
-- [Portfolio](https://erdevs.com/#portfolio): trabajos realizados (sitios institucionales, medios digitales, una tienda online, proyectos educativos y un mapa interactivo de memoria), más algunos diseños conceptuales marcados como tales (una radio, un colegio, un gimnasio, una plataforma de turnos y una tienda con pago online).
+- [Portfolio](https://erdevs.com/#portfolio): trabajos realizados (sitios institucionales, medios digitales, una tienda online, proyectos y plataformas educativas como un laboratorio virtual de Física y Química, y un mapa interactivo de memoria), más algunos diseños conceptuales marcados como tales (una radio, un colegio, un gimnasio, una plataforma de turnos y una tienda con pago online).
 
 ## Blog
 
